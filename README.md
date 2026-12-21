@@ -15,8 +15,8 @@ Enter an origin, destination, departure time and load weight, and the app compar
 You need [Docker](https://docs.docker.com/get-docker/) for the backend and [Node 24](https://nodejs.org) for the frontend. No API keys are required.
 
 ```sh
-git clone <repository-url>
-cd spotter-full-stack-test
+git clone https://github.com/Mussab2003/spotter-test.git
+cd spotter-test
 ```
 
 ### 1. Backend (Docker)
